@@ -1,20 +1,20 @@
 {
-  "name": "whool",
-  "package": "whool",
-  "version": "1.0.0",
-  "title": "مكتبة whool — مكتبة whool للغة APL للغة APL",
-  "description": "مكتبة whool للغة APL. كلمات عربية للغة APL تلف حزمة whool.",
-  "entry": "whool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "whool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "whool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-whool"
+ "name": "whool",
+ "package": "whool",
+ "version": "1.0.0",
+ "title": "مكتبة whool للغة APL",
+ "description": "مكتبة whool للغة APL. كلمات عربية للغة APL تلف حزمة whool.",
+ "entry": "whool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "whool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "whool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-whool"
 }
