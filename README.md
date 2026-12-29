@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة whool للغة APL
 
 مكتبة whool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `whool`.
